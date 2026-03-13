@@ -1,10 +1,10 @@
 {
-  "cssTheme": "Oxygen",
+  "cssTheme": "Catppuccin",
   "showViewHeader": true,
   "showRibbon": false,
   "enabledCssSnippets": [
     "astro-modular-styling"
   ],
-  "theme": "system",
+  "theme": "obsidian",
   "accentColor": ""
 }
