@@ -1,7 +1,7 @@
 ---
 title: Turns out Godot is viable for literally ANY task!
 date: 2026-06-03
-description: ""
+description: WOW it's been a week! I've been working on a CUSTOM Minecraft launcher called WAYWARD LAUNCHER and I'm excited to announce I've made a LOT of progress!
 tags:
   - news
 image: ""
