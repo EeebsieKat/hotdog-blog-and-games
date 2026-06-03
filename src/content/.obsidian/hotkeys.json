@@ -270,5 +270,14 @@
       ],
       "key": "O"
     }
+  ],
+  "obsidian-git:commit-smart": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "G"
+    }
   ]
 }
